@@ -1,17 +1,33 @@
-# flutter_project_hospital
+Flutter Hospital Management System (Demo)
 
-A new Flutter project.
+A Flutter-based Hospital Management System UI Demo Project.
 
-## Getting Started
+Current Features
 
-This project is a starting point for a Flutter application.
+- Dashboard UI
+- Custom Navigation Drawer
+- Multiple Pages and Routes
+- Patient Management UI
+- Doctor Management UI
+- Appointment Management UI
+- Clean and Responsive Interface
 
-A few resources to get you started if this is your first Flutter project:
+Technologies
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Material Design
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Project Status
+
+Currently, this project focuses on UI design and page navigation. Backend, Firebase authentication, and database integration are not implemented yet.
+
+Future Improvements
+
+- Firebase Integration
+- Backend API Integration
+- Database Connectivity
+- User Authentication
+- Dynamic Data Management
+
+Note: This is an ongoing learning and development project. More features will be added in future updates.
